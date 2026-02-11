@@ -1,4 +1,4 @@
-# Governance – GitHub Organisation der Stadt Winterthur
+# Governance der GitHub-Organisation der Stadt Winterthur
 
 Dieses Repository dokumentiert die Grundsätze und Rahmenbedingungen für die Nutzung der GitHub-Organisation der **Stadt Winterthur**.
 
@@ -94,6 +94,7 @@ Mindestens erforderlich:
 Beispiel:
 
 > Verantwortlich: Fachstelle Geoinformation Winterthur
+> 
 > Kontakt: [edgar.butwilowski@win.ch](mailto:edgar.butwilowski@win.ch)
 
 ## Zugriff und Rollen
